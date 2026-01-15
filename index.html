@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Du Lịch Đồi Cát Mũi Né - Bình Thuận</title>
+    <style>
+        /* PHẦN CSS - ĐỊNH DẠNG GIAO DIỆN */
+        /* Reset mặc định */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* 1. Header & Navigation */
+        header {
+            background-color: #ff7e5f; /* Màu cam của cát */
+            background-image: linear-gradient(315deg, #ff7e5f 0%, #feb47b 74%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #fff3e0;
+            text-decoration: underline;
+        }
+
+        /* 2. Banner chính */
+        .hero {
+            background-image: url('https://muine-explorer.com/kcfinder/upload/images/c5080e1ac76b2935707a.jpg'); /* Ảnh minh họa từ Wiki */
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+        }
+
+        /* 3. Các Section nội dung */
+        .container {
+            width: 80%;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #d35400;
+            border-bottom: 2px solid #d35400;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+        color: #e67e22;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        p {
+        margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* Định dạng bảng đường đi */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #fce4ec;
+            color: #c0392b;
+        }
+
+        /* Định dạng Grid cho phần Hoạt động */
+        .activity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            border: 1px solid #eee;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #ddd; /* Màu nền nếu ảnh chưa load */
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-title {
+            font-weight: bold;
+            color: #d35400;
+            margin-bottom: 10px;
+        }
+
+        /* 4. Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Mui Ne Sand Dunes</div>
+            <ul class="nav-links">
+                <li><a href="#gioi-thieu">Giới thiệu</a></li>
+                <li><a href="#vi-tri">Vị trí & Đường đi</a></li>
+                <li><a href="#hoat-dong">Hoạt động</a></li>
+                <li><a href="#lien-he">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section class="hero">
+        <div>
+            <h1>Đồi Cát Bay</h1>
+            <p>Tuyệt tác thiên nhiên giữa lòng Phan Thiết</p>
+        </div>
+    </section>
+
+    <main>
+        <section id="gioi-thieu" class="container">
+            <h2>1. Giới thiệu chung</h2>
+            <p><strong>Đồi Cát Mũi Né</strong> (hay còn gọi là Đồi Cát Bay, Đồi Cát Hồng) là một trong những thắng cảnh nổi tiếng nhất tại Bình Thuận. Điểm đặc biệt của nơi này là hình dáng và màu sắc của cát thay đổi liên tục theo từng giờ, từng ngày do tác động của gió biển.</p>
+            <p>Đây là nguồn cảm hứng vô tận cho các nhiếp ảnh gia và là điểm đến không thể bỏ qua của du khách khi đến thành phố Phan Thiết.</p>
+        </section>
+
+        <section id="vi-tri" class="container">
+        <h2>2. Vị trí & Hướng dẫn đường đi</h2>
+            <h3>📍 Vị trí địa lý</h3>
+            <p>Đồi cát nằm tại <strong>Khu phố 5, Phường Mũi Né, Thành phố Phan Thiết</strong>. Cách trung tâm thành phố Phan Thiết khoảng 20-22km về hướng Đông Bắc.</p>
+            
+            <h3>🚗 Cách di chuyển</h3>
+            <table>
+                <tr>
+                    <th>Phương tiện</th>
+                    <th>Lộ trình & Ghi chú</th>
+                </tr>
+                <tr>
+                    <td><strong>Xe máy</strong></td>
+                    <td>Thuê xe máy tại Phan Thiết (120k - 150k/ngày). Đi theo đường Huỳnh Thúc Kháng dọc bờ biển -> Võ Nguyên Giáp.</td>
+                </tr>
+                <tr>
+                    <td><strong>Xe Bus</strong></td>
+                    <td>Tuyến xe buýt số 1 (Tiến Lợi - Mũi Né - Hòn Rơm). Giá vé rẻ, dừng ngay gần đồi cát.</td>
+                </tr>
+                <tr>
+                    <td><strong>Xe Jeep</strong></td>
+                    <td>Thường đi theo tour 4 điểm (Đồi cát trắng, đồi cát đỏ, suối tiên, làng chài). Phù hợp nhóm bạn, gia đình.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="hoat-dong" class="container">
+            <h2>3. Trải nghiệm thú vị</h2>
+            <p>Đến với Đồi Cát Mũi Né, bạn không thể bỏ qua những hoạt động hấp dẫn sau:</p>
+            
+            <div class="activity-grid">
+                <div class="card">
+                    
+                    <img src="https://cattour.vn/images/albumProducts/2023/04/07/truot-cat-mui-ne-886-300.jpg" alt="Trượt cát">
+                    <div class="card-content">
+                        <div class="card-title">Trượt cát</div>
+                        <p>Trò chơi dân dã nhưng cực vui. Bạn sẽ thuê tấm ván nhựa (20k/tấm) và trượt từ đỉnh đồi xuống. Cảm giác mạnh và đầy tiếng cười.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    
+                    <img src="https://nld.mediacdn.vn/2015/xe-dia-hinh-chuan-bi-vao-thi-dau-1428745414613.JPG" alt="Đua xe địa hình">
+                    <div class="card-content">
+                        <div class="card-title">Lái xe địa hình (ATV)</div>
+                        <p>Thử thách bản lĩnh với xe mô tô 4 bánh vượt địa hình cát. Phù hợp nhất khi đi Đồi Cát Trắng (Bàu Trắng).</p>
+                    </div>
+                </div>
+
+                <div class="card"><img src="https://phanthietvn.com/wp-content/uploads/2020/03/doi-cat-bay-mui-ne-4.jpg" alt="Chụp ảnh sống ảo">
+                    <div class="card-content">
+                    <div class="card-title">Săn ảnh hoàng hôn/bình minh</div>
+                        <p>Thời điểm đẹp nhất là 5:00 - 6:00 sáng hoặc 16:30 - 17:30 chiều. Ánh sáng vàng cam tạo nên những bức ảnh nghệ thuật.</p>
+                  
+                    <div class="card-content">
+                        <div class="card-title">Ẩm thực đường phố</div>
+                         <div class="card"><img src="https://datviettour.com.vn/uploads/images/tin-tuc/khuyen-mai/tour-du-lich-phan-thiet-mui-ne-2n1d/dua-3-nhat.jpg">
+                        <p>Thưởng thức đặc sản ngay dưới chân đồi: Dừa ba nhát, bánh bột lọc, đậu hũ nóng...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+   <footer id="lien-he">
+        <p><strong>Huỳnh Thị Thùy Dương</strong></p>
+        <p>Lớp: 12A2</p>
+        <p>SĐT: 0354840316</p>
+        <p>gmail: thuyduong1982471@gmail.com</p>
+        <p>
+            Facebook:
+            <a href="https://www.facebook.com/share/1GKvZfqoc7/" target="_blank" style="color:#feb47b; text-decoration:none;">
+                https://www.facebook.com/share/1GKvZfqoc7/
+            </a>
+        </p>
+    </footer>
